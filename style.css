@@ -1,0 +1,261 @@
+
+/*Lines 5 to 106 is code for resetting the website style sheet so that default styling for whatever browser is used to open site is reset. 
+This way, don't have to worry about browser settings messing up styling*/
+
+/*
+html5doctor.com Reset Stylesheet
+v1.6.1
+Last Updated: 2010-09-17
+Author: Richard Clark - http://richclarkdesign.com
+Twitter: @rich_clark
+*/
+
+html, body, div, span, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+abbr, address, cite, code,
+del, dfn, em, img, ins, kbd, q, samp,
+small, strong, sub, sup, var,
+b, i,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, figcaption, figure,
+footer, header, hgroup, menu, nav, section, summary,
+time, mark, audio, video {
+    margin:0;
+    padding:0;
+    border:0;
+    outline:0;
+    font-size:100%;
+    vertical-align:baseline;
+    background:transparent;
+}
+
+body {
+    line-height:1;
+}
+
+article,aside,details,figcaption,figure,
+footer,header,hgroup,menu,nav,section {
+    display:block;
+}
+
+nav ul {
+    list-style:none;
+}
+
+blockquote, q {
+    quotes:none;
+}
+
+blockquote:before, blockquote:after,
+q:before, q:after {
+    content:'';
+    content:none;
+}
+
+a {
+    margin:0;
+    padding:0;
+    font-size:100%;
+    vertical-align:baseline;
+    background:transparent;
+}
+
+/* change colours to suit your needs */
+ins {
+    background-color:#ff9;
+    color:#000;
+    text-decoration:none;
+}
+
+/* change colours to suit your needs */
+mark {
+    background-color:#ff9;
+    color:#000;
+    font-style:italic;
+    font-weight:bold;
+}
+
+del {
+    text-decoration: line-through;
+}
+
+abbr[title], dfn[title] {
+    border-bottom:1px dotted;
+    cursor:help;
+}
+
+table {
+    border-collapse:collapse;
+    border-spacing:0;
+}
+
+/* change border colour to suit your needs */
+hr {
+    display:block;
+    height:1px;
+    border:0;  
+    border-top:1px solid #cccccc;
+    margin:1em 0;
+    padding:0;
+}
+
+input, select {
+    vertical-align:middle;
+}
+
+/* MY CODE STARTS HERE */
+
+/* START:  Nav Bar at Top of Page */
+
+#nav_bar {
+    padding-top: 20px;
+    padding-bottom: 5px;
+    padding-left: 10px;
+    margin-left: 10%;
+}
+
+#nav_bar li {
+    border: solid;
+    border-radius: 15px;
+    background-color: black;
+    width: 100px;
+}
+
+#nav_bar a {
+    text-align: center;
+    color: white;
+    text-decoration: none;
+    font-family: helvetica, "times new roman";
+}
+
+/* END:  Nav Bar at Top of Page */
+
+#menu_wrapper {
+    float: left;
+    width: 100%;
+    /*
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    */
+    background-color: ;
+    
+}
+
+#menu { /* syles navigation bar/menu at top of website */
+    padding-top: 20px;
+    width: 100%; /* makes nav bar menu stretch across entire length of browser */
+    height: 500px;
+    background-color: ;
+    font-family: helvetica, "times new roman";
+    float: left;
+    display: flex;
+    flex-direction: column;
+    /*
+    align-items: center;
+    */
+}
+
+#menu li { /* formats button shape that hold each nav bar menu item */
+    list-style-type: none;
+    padding-left: 20px;
+    /*
+    display: inline-block;
+    float: left;
+    */
+    width: 100%;
+    line-height: 20px;
+    text-align: left;
+}
+
+#menu a { /* formats text and spacing within each nav bar menu button so hyperlink default is not used */
+    text-decoration: none;
+    /*
+    color: #585858;
+    display: block;
+    border: solid;
+    border-color: #4FFFB0;
+    border-width: 5px;
+    background-color: white;
+    margin-right: 10px;
+    margin-bottom: 10px;
+    border-radius: 7px;
+    */
+}
+
+#menu a:hover {
+    background-color: #4FFFB0;
+}
+
+/* START:  Main Column (article content) */
+
+#wrapper {
+    float: left;
+    width: 80%;
+    background-color: ;
+    margin-left: 10%;
+    margin-right: 10%;
+}
+
+
+#main_col {
+    width: 100%;
+    font-family: helvetica;
+    background-color: ;
+    line-height: 1.75;
+    font-size: 16px;
+    text-align: left;
+}
+
+.goal {
+    padding-top: 20px;
+    color: #585858;
+}
+
+.steps {
+    color: #585858;
+}
+
+.article_step {
+    margin-top: 1.5em;
+    margin-bottom: 1.5em;
+    color: #585858;
+}
+
+.article_image {
+    display: block;
+    margin-left: 2%;
+    width: ;
+}
+
+.image_caption {
+    text-align: left;
+    margin-bottom: 1.5em;
+    color: #585858;
+    margin-left: 2%;
+}
+
+ul.main_col_article_list a {
+    text-decoration: none;
+    color: #585858;
+}
+
+ul.main_col_article_list {
+    padding-top: 40px;
+    padding-bottom: 5px;
+    padding-left: 0px;
+    font-family: helvetica, "times new roman";
+    list-style-position: inside;
+    list-style: none;
+    text-align: left;
+    text-decoration: none;
+    color: #585858; 
+}
+
+ul.main_col_article_list li {
+    padding-bottom: 15px;
+}
+
+/* END:  Main Column (article content) */
